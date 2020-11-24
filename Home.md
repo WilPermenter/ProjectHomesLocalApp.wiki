@@ -11,3 +11,11 @@ The goal of my project is to create a demo-able software to analyze two blocks o
 Current State 
 
 The current state of the project is still in a very alpha phase. Currently a user can input two blocks of text and the program will look up every word and compare it to a database that contains a location-based dictionary only contains the word and the location that it is used in. From testing there is around a 50% success rate based on blocks of text from the same author.  And around a 20% success rate in text from different authors.  The more text you input the more accurate the program. The next step for the project would be to continue adding some more key parts of forensic linguistics to be able to collect more data from the text to compare against later. I had hoped to dip my toes into machine learning from this but in its current state there is not enough data being put out to take advantage of machine learning techniques.  
+
+Useful Links 
+
+Wiki On Forensic Linguistics - https://en.wikipedia.org/wiki/Forensic_linguistics 
+
+GitHub For Project - https://github.com/WilPermenter/ProjectHomesLocalApp 
+
+GitHub For database - https://github.com/en-wl/wordlist 
